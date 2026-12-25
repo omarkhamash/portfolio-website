@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omar Al-Khamash | IT student</title>
+<meta name="claude:search" content="Personal portfolio website of an IT student at Aalborg University. Shows two coding projects with role and status, work experience, technical skills, education and contact. Fixed side menu, large headline, Danish and English language switch, light and dark theme.">
+<meta name="description" content="Portfolio of Omar Al-Khamash, BSc IT student at Aalborg University. A Python dashboard built with Streamlit and a smart-home web app on Cloudflare Workers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1320);--ink:light-dark(#10162a,#eef1fa);--soft:light-dark(#555d73,#a9b1c8);--line:light-dark(#dcdfe8,#2a3247);--blue:light-dark(#1d43d8,#8fa8ff);--field:light-dark(#1d43d8,#1a2f8f);--tint:light-dark(#eef1fd,#182038)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-weight:500;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:clamp(24px,2.8vw,32px)}
+em{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.02em}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.s{color:var(--soft)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--bg);padding:10px;z-index:9}
+main>section{padding:clamp(56px,8vw,104px) clamp(20px,5vw,72px);max-width:1180px}
+main>section+section{border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work" data-da="Gå til projekter">Skip to projects</a>
+
+<style>
+.shell{display:grid;grid-template-columns:264px minmax(0,1fr)}
+aside{position:sticky;top:0;height:100vh;height:100dvh;padding:32px 20px 32px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:40px;overflow:auto}
+.me{display:flex;gap:12px;align-items:center;text-decoration:none;line-height:1.3}
+.me img{flex:none;width:60px;height:60px;border-radius:50%;object-fit:cover}
+.me b{font-weight:600;white-space:nowrap;font-size:16px;display:block}.me small{font-size:14px;color:var(--soft)}
+aside nav a{display:flex;align-items:center;min-height:40px;text-decoration:none;color:var(--soft);transition:color .2s}
+aside nav a:hover{color:var(--ink)}
+aside nav a.on{color:var(--ink);font-weight:600}
+aside nav a.on::before{content:"";width:18px;height:2px;background:var(--blue);margin-right:10px}
+.foot{margin-top:auto;font-size:15px;display:grid;gap:6px}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;width:max-content;margin-top:12px}
+.lang button{min-height:44px;padding:0 14px;font-size:15px}
+.lang [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){
+ .shell{display:block}
+ aside{position:static;height:auto;border:0;border-bottom:1px solid var(--line);padding:16px 20px 8px;display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center}
+ aside nav{grid-column:1/-1;display:flex;flex-wrap:wrap;column-gap:18px}
+ aside nav a{min-height:44px}aside nav a.on::before{display:none}
+ .foot{margin:0}.foot>:not(.lang){display:none}.lang{margin:0}
+}
+</style>
+<div class="shell">
+<aside>
+ <a class="me" href="#top"><img src="omar.jpg" width="60" height="60" alt="Portrait of Omar Al-Khamash"><span><b>Omar Al-Khamash</b><small data-da="IT-studerende, AAU">IT student, AAU</small></span></a>
+ <nav id="nav" aria-label="Sections">
+  <a href="#work" data-da="Projekter">Projects</a>
+  <a href="#experience" data-da="Erfaring">Experience</a>
+  <a href="#stack" data-da="Teknologier">Technical stack</a>
+  <a href="#education" data-da="Uddannelse">Education</a>
+  <a href="#contact" data-da="Kontakt">Contact</a>
+ </nav>
+ <div class="foot">
+  <span class="s" data-da="Aalborg, Danmark">Aalborg, Denmark</span>
+  <a href="https://www.linkedin.com/in/omar-khamash-932a26194">LinkedIn</a>
+  <a href="https://github.com/omarkhamash">GitHub</a>
+  <div class="lang" role="group" aria-label="Language / Sprog"><button id="en" aria-pressed="true" lang="en">English</button><button id="da" aria-pressed="false" lang="da">Dansk</button></div>
+ </div>
+</aside>
+<main>
+
+<style>
+#top{min-height:min(100vh,860px);display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px 56px;align-content:center;align-items:end}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.01;letter-spacing:-.04em}
+#top .lead{margin-top:28px;font-size:20px;max-width:34em}
+.go{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:32px}
+.btn{background:var(--field);color:#fff;text-decoration:none;padding:0 22px;min-height:50px;display:inline-flex;align-items:center;border-radius:8px;font-weight:500}
+.btn:hover{filter:brightness(1.12)}
+.now{border-top:1px solid var(--line)}
+.now div{padding:16px 0;border-bottom:1px solid var(--line)}
+.now dt{font-size:14px;color:var(--soft)}.now dd{font-weight:500;line-height:1.35}
+@media(max-width:1080px){#top{grid-template-columns:1fr;min-height:0}.now{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));column-gap:24px}}
+</style>
+<section id="top">
+ <div>
+  <h1 data-da="IT&#8209;studerende, der lærer ved at bygge <em>brugbar software.</em>">IT student who learns by building <em>useful software.</em></h1>
+  <p class="lead s" data-da="Jeg læser BSc i Informationsteknologi på Aalborg Universitet. Jeg bygger webapps til at planlægge projekter og styre enheder i hjemmet.">I study BSc Information Technology at Aalborg University. I build web apps to plan projects and control devices at home.</p>
+  <div class="go"><a class="btn" href="#work" data-da="Se projekter">View projects</a><span data-da='<a href="cv/Omar-Al-Khamash-CV-da.pdf">CV (PDF)</a>'><a href="cv/Omar-Al-Khamash-CV-en.pdf">CV (PDF)</a></span><a href="https://www.linkedin.com/in/omar-khamash-932a26194">LinkedIn</a></div>
+ </div>
+ <dl class="now">
+  <div><dt data-da="Nu">Now</dt><dd data-da="1. semester, BSc IT">First semester, BSc IT</dd></div>
+  <div><dt data-da="Søger">Looking for</dt><dd data-da="Studiejob inden for IT, data eller AI i Aalborg">Student job in IT, data or AI in Aalborg</dd></div>
+  <div><dt data-da="Sprog">Languages</dt><dd data-da="Dansk, engelsk og arabisk">Danish, English and Arabic</dd></div>
+ </dl>
+</section>
+
+<style>
+.head{margin-bottom:clamp(32px,5vw,56px);display:grid;gap:12px}.head p{max-width:38em}
+article.p{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 48px;padding:44px 0;border-top:1px solid var(--line);align-items:start}
+article.p:last-child{padding-bottom:0}
+.pic{background:var(--field);border-radius:10px;padding:26px 26px 0;overflow:hidden;color:#fff;display:block;text-decoration:none}
+.pic img{display:block;width:100%;height:auto;border-radius:8px 8px 0 0}
+.tag{color:var(--blue);font-weight:500;font-size:15px;margin-bottom:8px}
+article.p h3+p{margin-top:14px}
+dl.f{margin-top:22px;font-size:16px}
+dl.f div{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+dl.f dt{color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px;font-weight:500}.links a{min-height:44px;display:inline-flex;align-items:center}
+.shots{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:0;padding:0}
+.shots figure{margin:0}.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.shots figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
+@media(max-width:700px){.shots{grid-template-columns:1fr 1fr;gap:20px 14px}}
+@media(max-width:1000px){article.p{grid-template-columns:1fr}}
+</style>
+<section id="work">
+ <div class="head"><h2 data-da="Projekter">Projects</h2><p class="s" data-da="To kodeprojekter fra 2026.">Two coding projects from 2026.</p></div>
+
+ <article class="p">
+  <a class="pic" href="https://diy-dashboard-wbennhqwxveqmpphptvef5.streamlit.app"><img src="diy-dashboard.png" width="1120" height="1000" alt="The shopping tab of the DIY dashboard with remaining cost, items, prices and stores"></a>
+  <div>
+   <p class="tag" data-da="Eget projekt, under udvikling">Personal project, work in progress</p>
+   <h3>DIY dashboard</h3>
+   <p class="s" data-da="En webapp, der holder styr på byggeprojekter i hjemmet. Brugeren vælger et projekt, krydser varer af og ser, hvad der mangler at blive købt for.">A web app that keeps track of building projects at home. The user selects a project, ticks off items and sees the cost of what is left to buy.</p>
+   <dl class="f">
+    <div><dt data-da="Min del">My part</dt><dd data-da="Jeg byggede selv den første version. Guide, sikkerhedstjek og tests er skrevet med Claude.">I built the first version myself. The guide, safety checks and tests are written with Claude.</dd></div>
+    <div><dt data-da="Bygget med">Built with</dt><dd>Python, Streamlit, JSON, Git</dd></div>
+    <div><dt data-da="Løst problem">Solved</dt><dd data-da="I den første version passede totalen ikke, når en vare blev krydset af. Jeg løste det ved at gemme først og køre siden igen.">In the first version, the total was wrong after an item was ticked off. I solved it by saving first and then rerunning the page.</dd></div>
+    <div><dt>Status</dt><dd data-da="Indkøbsliste, guide og sikkerhedstjek virker nu.">The shopping list, guide and safety checks work now.</dd></div>
+   </dl>
+   <div class="links"><a href="https://diy-dashboard-wbennhqwxveqmpphptvef5.streamlit.app" data-da="Åbn appen">Open the app</a><a href="https://github.com/omarkhamash/diy-dashboard" data-da="Se koden">View the code</a></div>
+  </div>
+ </article>
+
+ <article class="p">
+  <a class="pic" href="haven-demo/index.html"><img src="haven.png" width="1120" height="1000" loading="lazy" alt="The Haven dashboard with simulated devices: two air purifiers, two cameras and a side menu"></a>
+  <div>
+   <p class="tag" data-da="Eget projekt, under udvikling">Personal project, work in progress</p>
+   <h3>Haven</h3>
+   <p class="s" data-da="En app, der samler alle mine smart home-enheder ét sted. Den dækker luftrensere, kameraer, lys og vaskemaskine.">An app that gathers all my smart home devices in a single app. It covers air purifiers, cameras, lights and laundry.</p>
+   <dl class="f">
+    <div><dt data-da="Min del">My part</dt><dd data-da="Idé, krav og udgivelse. Koden er skrevet med Claude.">Idea, requirements and deployment. The code is written with Claude.</dd></div>
+    <div><dt data-da="Bygget med">Built with</dt><dd>JavaScript, Cloudflare Workers, D1, Git</dd></div>
+    <div><dt>Status</dt><dd data-da="Testversion. Demoen og billederne viser simulerede enheder. Den rigtige app kræver login, og koden er privat.">Staging version. The demo and the images show simulated devices. The real app requires a login and the code is private.</dd></div>
+   </dl>
+   <div class="links"><a href="haven-demo/index.html" data-da="Prøv demoen">Try the demo</a></div>
+  </div>
+  <div class="shots">
+   <figure><img src="haven-air.png" width="780" height="1560" loading="lazy" alt="Haven on a phone: air quality and air purifier"><figcaption data-da="Luftkvalitet og luftrenser">Air quality and air purifier</figcaption></figure>
+   <figure><img src="haven-lights.png" width="780" height="1560" loading="lazy" alt="Haven on a phone: light brightness and colour"><figcaption data-da="Lysstyrke og farve">Light brightness and colour</figcaption></figure>
+   <figure><img src="haven-laundry.png" width="780" height="1560" loading="lazy" alt="Haven on a phone: laundry status"><figcaption data-da="Status på vasketøj">Laundry status</figcaption></figure>
+   <figure><img src="haven-cameras.png" width="780" height="1560" loading="lazy" alt="Haven on a phone: cameras"><figcaption data-da="Kameraer">Cameras</figcaption></figure>
+  </div>
+ </article>
+</section>
+
+<style>
+.row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:6px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row h3{font-size:24px}.row p{margin-top:6px;max-width:40em}
+@media(max-width:620px){.row{grid-template-columns:1fr}}
+</style>
+<section id="experience">
+ <div class="head"><h2 data-da="Erfaring">Experience</h2></div>
+ <div class="row"><span class="s">2025 – 2026</span><div><h3 data-da="Salgskonsulent, Power">Sales consultant, Power</h3><p class="s" data-da="Rådgivning og kundeservice inden for forbrugerelektronik, ved siden af studiet.">Advice and customer service in consumer electronics, alongside my studies.</p></div></div>
+ <div class="row"><span class="s">2020 – 2025</span><div><h3 data-da="Salgskonsulent, Telenor">Sales consultant, Telenor</h3><p class="s" data-da="Deltid i butikken i Aalborg Storcenter. Rådgivning om telefoni og teknik.">Part-time in the Aalborg Storcenter store. Advice on phones, subscriptions and technology.</p></div></div>
+ <div class="row"><span class="s">2019 – 2020</span><div><h3 data-da="Den Kongelige Livgarde">Royal Life Guards</h3><p class="s" data-da="Militærtjeneste.">Military service.</p></div></div>
+ <div class="row"><span class="s" data-da="Fritid, aktiv">Spare time, active</span><div><h3 data-da="Fodbolddommer, DBU Jylland">Football referee, DBU Jylland</h3></div></div>
+</section>
+
+<section id="stack">
+ <div class="head"><h2 data-da="Teknologier">Technical stack</h2><p class="s" data-da="Delt op efter, hvor jeg har brugt eller lært dem.">Grouped by where I have used or learned them.</p></div>
+ <div class="row"><span class="s" data-da="I egne projekter">In my own projects</span><h3>Python, Streamlit, JavaScript, Cloudflare Workers, Git, GitHub, VS Code</h3></div>
+ <div class="row"><span class="s" data-da="Undervises på studiet">Taught in my degree</span><h3>C, Python, SQL, Java</h3></div>
+ <div class="row"><span class="s" data-da="Metode og rapport">Methods and reports</span><h3 data-da="Usability-test, kommunikationsanalyse, LaTeX, Word">Usability testing, communication analysis, LaTeX, Word</h3></div>
+ <div class="row"><span class="s" data-da="AI-værktøjer">AI tools</span><div><h3>Claude</h3><p class="s" data-da="Til at lære programmering, finde fejl og skrive koden til Haven.">For learning to program, debugging and writing the code for Haven.</p></div></div>
+</section>
+
+<section id="education">
+ <div class="head"><h2 data-da="Uddannelse">Education</h2></div>
+ <div class="row"><span class="s" data-da="2026 – nu">2026 – present</span><div><h3 data-da="BSc i Informationsteknologi">BSc in Information Technology</h3><p class="s" data-da="Aalborg Universitet">Aalborg University</p></div></div>
+ <div class="row"><span class="s">2016 – 2019</span><div><h3 data-da="STX med bioteknologi">Upper secondary (STX), biotechnology</h3><p class="s">Aalborghus Gymnasium</p></div></div>
+</section>
+
+<style>
+#contact{max-width:none;background:var(--field);color:#fff;border:0}
+#contact h2{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}
+.mail{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:36px;font-size:clamp(19px,2.4vw,24px)}
+.mail button{border:1px solid #fff;border-radius:8px;min-height:46px;padding:0 18px;font-size:16px}
+.mail button:hover{background:#fff;color:#10162a}
+.end{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:clamp(56px,8vw,96px);font-size:15px}
+#contact :focus-visible{outline-color:#fff}
+@media print{aside,.go,.pic,.shots,.lang,#copy,.skip{display:none!important}.shell,#top,article.p{display:block}#top{min-height:0}main>section{padding:16px 0;break-inside:auto}article.p,.row{padding:12px 0;break-inside:avoid}body{font-size:12px}h1{font-size:30px}#contact{background:none;color:#000}#contact h2{font-size:22px}.end{display:none}}
+</style>
+<section id="contact">
+ <h2 data-da="Kontakt mig om et <em>studiejob.</em>">Contact me about a <em>student job.</em></h2>
+ <div class="mail"><a href="mailto:omarkh0509@gmail.com">omarkh0509@gmail.com</a><button id="copy" data-da="Kopiér e-mail">Copy email</button></div>
+ <div class="end"><span>Omar Al-Khamash</span><a href="https://www.linkedin.com/in/omar-khamash-932a26194">LinkedIn</a><a href="https://github.com/omarkhamash">GitHub</a><span data-da='<a href="cv/Omar-Al-Khamash-CV-da.pdf">CV (PDF)</a>'><a href="cv/Omar-Al-Khamash-CV-en.pdf">CV (PDF)</a></span><span>2026</span></div>
+</section>
+</main>
+</div>
+
+<script>
+{
+const $=i=>document.getElementById(i), items=[...document.querySelectorAll('[data-da]')];
+items.forEach(e=>e.dataset.en=e.innerHTML);
+const setLang=l=>{
+  document.documentElement.lang=l;
+  items.forEach(e=>e.innerHTML=e.dataset[l]);
+  for(const k of['en','da'])$(k).setAttribute('aria-pressed',k===l);
+};
+for(const k of['en','da'])$(k).onclick=()=>{setLang(k);try{localStorage.setItem('lang',k)}catch{}};
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+if(saved==='da')setLang('da');
+
+$('copy').onclick=async()=>{
+  const da=document.documentElement.lang==='da';let ok=true;
+  try{await navigator.clipboard.writeText('omarkh0509@gmail.com')}catch{ok=false}
+  $('copy').textContent=ok?(da?'Kopieret':'Copied'):(da?'Kunne ikke kopiere':'Could not copy');
+  setTimeout(()=>{$('copy').textContent=$('copy').dataset[document.documentElement.lang]},1800);
+};
+
+const links=[...document.querySelectorAll('#nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(x=>{
+  if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+x.target.id));
+}),{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('main>section').forEach(s=>spy.observe(s));
+}
+</script>
+</body>
+</html>

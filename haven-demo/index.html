@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e4ece8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Haven">
+<meta name="robots" content="noindex, nofollow">
+<title>Haven demo</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<style>#open-settings,#settings{display:none!important}</style>
+</head>
+<body>
+<a class="skip" href="#cards">Skip to devices</a>
+<header class="top">
+  <div><p class="brand">Haven</p><h1 id="greeting">Haven</h1></div>
+  <button class="icon-btn" id="open-settings" type="button" aria-label="Open settings" hidden></button>
+</header>
+<p id="demo" class="banner" hidden>Demo data. These devices are simulated.</p>
+<main id="home" hidden>
+  <div class="side">
+    <section class="hero" id="hero" aria-label="Home summary"></section>
+    <nav class="filters" aria-label="Device filters" id="filters"></nav>
+  </div>
+  <div class="content">
+  <section id="cards" class="cards" aria-label="Devices" tabindex="-1"></section>
+  <p id="empty" class="quiet center" hidden></p>
+  <p id="updated" class="quiet center" role="status" aria-live="polite"></p>
+  <details class="settings" id="settings">
+    <summary>Connections &amp; settings</summary>
+    <div id="settings-body"></div>
+  </details>
+  </div>
+</main>
+<main id="auth" class="auth" hidden></main>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <form method="dialog">
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-text"></p>
+    <div class="row end"><button value="cancel" class="btn ghost" id="dialog-cancel">Cancel</button><button value="ok" class="btn" id="dialog-ok">Confirm</button></div>
+  </form>
+</dialog>
+<script src="mock.js"></script>
+<script src="app.js" type="module"></script>
+</body>
+</html>
