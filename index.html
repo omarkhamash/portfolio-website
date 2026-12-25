@@ -4,8 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Omar Al-Khamash | IT student</title>
-<meta name="claude:search" content="Personal portfolio website of an IT student at Aalborg University. Shows two coding projects with role and status, work experience, technical skills, education and contact. Fixed side menu, large headline, light and dark theme.">
 <meta name="description" content="Portfolio of Omar Al-Khamash, BSc IT student at Aalborg University. A Python dashboard built with Streamlit and a smart-home web app on Cloudflare Workers.">
+<link rel="canonical" href="https://omarkhamash.github.io/portfolio-website/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://omarkhamash.github.io/portfolio-website/">
+<meta property="og:title" content="Omar Al-Khamash | IT student">
+<meta property="og:description" content="IT student at Aalborg University looking for a student job in IT, data or AI in Aalborg.">
+<meta property="og:image" content="https://omarkhamash.github.io/portfolio-website/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Omar Al-Khamash, IT student who learns by building useful software">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
@@ -106,6 +116,7 @@ dl.f{margin-top:22px;font-size:16px}
 dl.f div{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
 dl.f dt{color:var(--soft)}
 .links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px;font-weight:500}.links a{min-height:44px;display:inline-flex;align-items:center}
+.note{font-size:15px;margin-top:4px}
 .shots{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:0;padding:0}
 .shots figure{margin:0}.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .shots figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
@@ -128,6 +139,7 @@ dl.f dt{color:var(--soft)}
     <div><dt>Status</dt><dd>The shopping list, guide and safety checks work now.</dd></div>
    </dl>
    <div class="links"><a href="https://diy-dashboard-wbennhqwxveqmpphptvef5.streamlit.app">Open the app</a><a href="https://github.com/omarkhamash/diy-dashboard">View the code</a></div>
+   <p class="s note">The app may need a minute to wake up.</p>
   </div>
  </article>
 
@@ -136,7 +148,7 @@ dl.f dt{color:var(--soft)}
   <div>
    <p class="tag">Personal project, work in progress</p>
    <h3>Haven</h3>
-   <p class="s">An app that gathers all my smart home devices in a single app. It covers air purifiers, cameras, lights and laundry.</p>
+   <p class="s">An app that gathers all my smart home devices in one place. It covers air purifiers, cameras, lights and laundry.</p>
    <dl class="f">
     <div><dt>My part</dt><dd>Idea, requirements and deployment. The code is written with Claude.</dd></div>
     <div><dt>Built with</dt><dd>JavaScript, Cloudflare Workers, D1, Git</dd></div>
@@ -187,7 +199,8 @@ dl.f dt{color:var(--soft)}
 .mail{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:36px;font-size:clamp(19px,2.4vw,24px)}
 .mail button{border:1px solid #fff;border-radius:8px;min-height:46px;padding:0 18px;font-size:16px}
 .mail button:hover{background:#fff;color:#10162a}
-.end{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:clamp(56px,8vw,96px);font-size:15px}
+.end a{min-height:44px;display:inline-flex;align-items:center}
+.end{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;margin-top:clamp(56px,8vw,96px);font-size:15px}
 #contact :focus-visible{outline-color:#fff}
 @media print{aside,.go,.pic,.shots,#copy,.skip{display:none!important}.shell,#top,article.p{display:block}#top{min-height:0}main>section{padding:16px 0;break-inside:auto}article.p,.row{padding:12px 0;break-inside:avoid}body{font-size:12px}h1{font-size:30px}#contact{background:none;color:#000}#contact h2{font-size:22px}.end{display:none}}
 </style>
