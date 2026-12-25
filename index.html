@@ -127,19 +127,25 @@ dl.f dt{color:var(--soft)}
  <div class="head"><h2>Projects</h2><p class="s">Two coding projects from 2026.</p></div>
 
  <article class="p">
-  <a class="pic" href="https://diy-dashboard-wbennhqwxveqmpphptvef5.streamlit.app"><img src="diy-dashboard.png" width="1120" height="1000" alt="The shopping tab of the DIY dashboard with remaining cost, items, prices and stores"></a>
+  <a class="pic" href="https://my-diy-dashboard.streamlit.app"><img src="diy-dashboard.png" width="1120" height="1000" alt="The shopping tab of the DIY dashboard: DKK 162.50 and 2 items left to buy, with one item ticked off"></a>
   <div>
    <p class="tag">Personal project, work in progress</p>
    <h3>DIY dashboard</h3>
-   <p class="s">A web app that keeps track of building projects at home. The user selects a project, ticks off items and sees the cost of what is left to buy.</p>
+   <p class="s">A web app that keeps track of building projects at home. Each user has their own projects with a shopping list, a step-by-step guide and safety checks. HandyAId, a built-in AI helper, can plan and draw a new project from a short description.</p>
    <dl class="f">
-    <div><dt>My part</dt><dd>I built the first version myself. I used AI to help me learn.</dd></div>
-    <div><dt>Built with</dt><dd>Python, Streamlit, JSON, Git</dd></div>
+    <div><dt>My part</dt><dd>I built the first version myself and used AI to help me learn. The newer features are my ideas, and their code is written with Claude.</dd></div>
+    <div><dt>Built with</dt><dd>Python, Streamlit, Supabase, Claude API, Git</dd></div>
     <div><dt>Solved</dt><dd>In the first version, the total was wrong after an item was ticked off. I solved it by saving first and then rerunning the page.</dd></div>
-    <div><dt>Status</dt><dd>The shopping list, guide and safety checks work now.</dd></div>
+    <div><dt>Status</dt><dd>Login, shopping list, illustrated guides and safety checks work now. HandyAId needs a password, because each request costs money.</dd></div>
    </dl>
-   <div class="links"><a href="https://diy-dashboard-wbennhqwxveqmpphptvef5.streamlit.app">Open the app</a><a href="https://github.com/omarkhamash/diy-dashboard">View the code</a></div>
-   <p class="s note">The app may need a minute to wake up.</p>
+   <div class="links"><a href="https://my-diy-dashboard.streamlit.app">Open the app</a><a href="https://github.com/omarkhamash/diy-dashboard">View the code</a></div>
+   <p class="s note">The app may need a minute to wake up. Create a user to try it with your own project.</p>
+  </div>
+  <div class="shots">
+   <figure><img src="diy-handyaid.png" width="780" height="730" loading="lazy" alt="DIY dashboard on a phone: a text field where the user tells HandyAId what to make"><figcaption>HandyAId, the AI helper</figcaption></figure>
+   <figure><img src="diy-guide.png" width="780" height="730" loading="lazy" alt="DIY dashboard on a phone: a guide step with a drawing of the bed frame"><figcaption>Guide with drawings</figcaption></figure>
+   <figure><img src="diy-overview.png" width="780" height="730" loading="lazy" alt="DIY dashboard on a phone: cost, progress and a drawing of the floor bed"><figcaption>Overview and progress</figcaption></figure>
+   <figure><img src="diy-login.png" width="780" height="730" loading="lazy" alt="DIY dashboard on a phone: the page for creating a user"><figcaption>Users with their own projects</figcaption></figure>
   </div>
  </article>
 
@@ -181,10 +187,10 @@ dl.f dt{color:var(--soft)}
 
 <section id="stack">
  <div class="head"><h2>Technical stack</h2><p class="s">Grouped by where I have used or learned them.</p></div>
- <div class="row"><span class="s">In my own projects</span><h3>Python, Streamlit, JavaScript, Cloudflare Workers, Git, GitHub, VS Code</h3></div>
+ <div class="row"><span class="s">In my own projects</span><h3>Python, Streamlit, Supabase, JavaScript, Cloudflare Workers, Git, GitHub, VS Code</h3></div>
  <div class="row"><span class="s">Taught in my degree</span><h3>C, Python, SQL, Java</h3></div>
  <div class="row"><span class="s">Methods and reports</span><h3>Usability testing, communication analysis, LaTeX, Word</h3></div>
- <div class="row"><span class="s">AI tools</span><div><h3>Claude</h3><p class="s">For learning to program, debugging and writing the code for Haven.</p></div></div>
+ <div class="row"><span class="s">AI tools</span><div><h3>Claude</h3><p class="s">For learning to program, debugging, and writing the code for Haven and the newer DIY dashboard features.</p></div></div>
 </section>
 
 <section id="education">
